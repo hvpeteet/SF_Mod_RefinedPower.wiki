@@ -1,3 +1,8 @@
 * [Home](Home)
 * [All Buildings](Buildings)
     * [Wind Turbines](WindTurbines)
+    * [Water Turbines](WaterTurbines)
+    * [Solar Panels](SolarPanels)
+    * [Reactors](Reactors)
+    * [Dyson Sphere](DysonSphere)
+* [All Items](Items)
