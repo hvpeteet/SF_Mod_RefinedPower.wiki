@@ -3,11 +3,11 @@ Wind turbines have a area of effect. This means that the power production will d
 
 Having 4 turbines in an area will produce the same amount as one turbine.
 
-The area of effect is
+The area of effect is as follows:
 
-Mk1 3 foundations.
-Mk2 6 foundations.
-Mk3 10 foundations.
+Mk1 3 foundations.<br>
+Mk2 6 foundations.<br>
+Mk3 10 foundations.<br>
 
 ### Wind Turbine Mk1:
 Can Generate power from 10MW-30MW depending on the height. If more than 1 turbine is in its range it will produce less. Maxes out at 4 turbines and generates no power at all.
