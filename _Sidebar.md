@@ -1,2 +1,4 @@
 [Home](Home)
-[Buildings](Buildings)
+**Buildings**
+[All Buildings](Buildings)
+[Wind Turbines](WindTurbines)
