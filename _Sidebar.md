@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Schematics](Schematics)
 * All Buildings
     * [Wind Turbines](WindTurbines)
     * [Water Turbines](WaterTurbines)
@@ -13,3 +14,5 @@
     * [Generators](MPGenerators)
     * [Chimneys](MPChimneys)
 * [All Items](Items)
+* [Change Logs](ChangeLogs)
+    * [v2.1.0](CL_v2.1.0)
