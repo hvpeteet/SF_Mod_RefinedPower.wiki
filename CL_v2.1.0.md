@@ -5,29 +5,28 @@
 * Carbon Item Icons Fixed
 
 
-
 ### Modular Power Update:
 #### New Buildings:
-* **Platforms:**
+* Platforms:
     * Boiler Platform
     * Converter Platform
     * Cooler Platform
-* Heaters
+* Heaters:
     * Biomass Heater
     * Coal Heater
     * Solution Heater
     * Nuclear Heater
-* Boilers
+* Boilers:
     * Boiler Mk1
     * Boiler Mk2
-* Turbines
+* Turbines:
     * Turbine Mk1
     * Turbine Mk2
-* Generators
+* Generators:
     * LV Generator
     * MV Generator
     * HV Generator
-* Chimneys
+* Chimneys:
     * Steam Chimney
     * Co2 Chimney
 
@@ -35,3 +34,6 @@
 * Co2
 * High Pressure Steam
 * Low Pressure Steam
+
+#### New Recipes
+* Co2 + Limestone -> Carbon Dust
