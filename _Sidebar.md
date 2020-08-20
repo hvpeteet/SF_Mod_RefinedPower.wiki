@@ -5,4 +5,11 @@
     * [Solar Panels](SolarPanels)
     * [Reactors](Reactors)
     * [Dyson Sphere](DysonSphere)
+* Modular Power
+    * [Platforms](MPPlatforms)
+    * [Heaters](MPHeaters)
+    * [Boilers](MPBoilers)
+    * [Turbines](MPTurbines)
+    * [Generators](MPGenerators)
+    * [Chimneys](MPChimneys)
 * [All Items](Items)
