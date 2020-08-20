@@ -1,5 +1,5 @@
 * [Home](Home)
-* [All Buildings](Buildings)
+* All Buildings
     * [Wind Turbines](WindTurbines)
     * [Water Turbines](WaterTurbines)
     * [Solar Panels](SolarPanels)
