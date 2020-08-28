@@ -7,3 +7,25 @@ Ficsit pioneers can now have refined power production that can provide a variety
 ## Multiplayer support:
 
 Refined Power has always had multiplayer support as a high priority for any update and this will not change in the slightest. To make sure that playing with your friends is possible and to have a fun experience! While multiplayer support isn't 100% finished yet, we do hope we can fix these little bugs in the future!
+
+##Buildings
+###There are is in total 19 Buildings in the mod and 7 of them are green energy
+Mk.1 wind turbine
+Mk.2 Wind Turbine
+MK.3 Wind Turbine
+Automated Biomass Burner
+Mk.1 Water Turbine
+Biomass Heater
+Coal Heater
+Solution Heater
+Nuclear Heater
+Boiler Mk.1
+Boiler Mk.2
+Turbine Mk.1
+Turbine Mk.2
+LV Generator
+MV Generator
+HV Generator
+Mini Reactor
+Arc Reactor
+Dyson Sphere
