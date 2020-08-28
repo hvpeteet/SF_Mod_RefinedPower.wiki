@@ -32,12 +32,4 @@ Mini Reactor,
 Arc Reactor,
 Dyson Sphere.
 
-## Building Cost
-
-#### Mk.1 Wind Turbine.
-
-Mk.1 Wind turbine Building Cost
-
-
-
 
