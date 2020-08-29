@@ -10,7 +10,7 @@ Refined Power has always had multiplayer support as a high priority for any upda
 
 ## Buildings
 
-### There are in total 19 Buildings in the mod and 7 of them are green energy
+### There are in total 22 Buildings in the mod and 7 of them are green energy
 
 Mk.1 wind turbine,
 Mk.2 Wind Turbine,
@@ -34,5 +34,12 @@ Converter Platform,
 Mini Reactor,
 Arc Reactor,
 Dyson Sphere.
+
+
+Mk.1 Wind Turbine:
+Mk.1 Wind
+Building Cost
+Building Tier
+
 
 
