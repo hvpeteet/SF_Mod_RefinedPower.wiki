@@ -37,3 +37,5 @@
 
 #### New Recipes
 * Co2 + Limestone -> Carbon Dust
+* Carbon Dust + Iron Ingot -> Steel
+* Low Pressure Steam -> Water
