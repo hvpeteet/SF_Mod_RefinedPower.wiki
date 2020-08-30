@@ -17,3 +17,4 @@
 * [Change Logs](ChangeLogs)
     * [v2.1.0](CL_v2.1.0)
     * [v2.1.1](CL_v2.1.1)
+    * [v2.1.2](CL_v2.1.2)
