@@ -7,3 +7,4 @@
 * Nerfed Steam & Co2 Chimneys 60m^3 / Min.
 * Added platform direction indicator to model.
 * Added Clearance to all Buildings.
+* Fixed Turbine & Generator sound button not stopping sound.
