@@ -1,4 +1,4 @@
-## Change Log - Version 2.1.2
+## Change Log - Version 2.1.3
 **Bug Fixes:**
 * Fixed Nuclear Heater Clearance Issue.
 * Fixed Solution Heater Burn Percentage Progress bar.
@@ -8,3 +8,5 @@
 * Added platform direction indicator to model.
 * Added Clearance to all Buildings.
 * Fixed Turbine & Generator sound button not stopping sound.
+* Water Alt Recipe now in the refinery
+* Removed Debug Code
