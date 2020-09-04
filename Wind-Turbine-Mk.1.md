@@ -1,4 +1,14 @@
-## Wind Turbine Mk.1
+### //Wind Turbine Mechanics
+
+Wind turbines have an area of effect. This means that the power production will decrease per amount of turbines in the area of effect. The area effect allows for a maximum of 4 turbines before it stops producing.
+
+Having 4 turbines in an area will produce the same amount as one turbine.
+
+The area of effect is as follows:
+
+Mk1 3 foundations.
+Mk2 6 foundations.
+Mk3 10 foundations.
 
 ### //Building Description:
 
