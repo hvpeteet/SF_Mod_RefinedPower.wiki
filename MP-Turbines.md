@@ -7,7 +7,15 @@ The Low Pressure Steam must be piped out the turbines into a Steam cooling tower
 
 ### Building Usage Rates:
 
+| Building Name   | Item Tested         | Consumption | Production |
+| --------------- | ------------------- | ----------- | ---------- |
+| Turbine Mk1     | High Pressure Steam | ~24/Min     | ~12/Min    |
+| Turbine Mk2     | High Pressure Steam | ~45/Min     | ~22/Min    |
 
 ### Building Cost:
 
+TBD
+
 ### Building Tier:
+
+TBD

@@ -4,3 +4,11 @@ Boilers are placed on top of Heaters and will turn Water into High Pressure Stea
 The Mk1 will consume approx 44m3/min water and produce approx 72m3/min High Pressure Steam.
 
 The Mk2 will consume approx 77m3/min water and produce approx 123m3/min High Pressure Steam.
+
+
+### Building Usage Rates:
+
+| Building Name  | Item Tested | Consumption | Production  |
+| -------------- | ----------- | ----------- | ----------- |
+| Boiler Mk1     | Water       | ~44/Min     | ~72/Min     |
+| Boiler Mk2     | Water       | ~77/Min     | ~132/Min    |
