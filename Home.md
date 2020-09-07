@@ -1,4 +1,7 @@
-Welcome to the Refined Power wiki!
+
+<center><img height="200px" src="https://raw.githubusercontent.com/mrhid6/SF_Mod_RefinedPower/master/Images/RP_SMR_004-1.png"/></center>
+
+<center><h1>Welcome to the Refined Power wiki!</h1></center>
 
 
 ## Introduction:
