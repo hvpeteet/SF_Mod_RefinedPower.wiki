@@ -5,4 +5,46 @@ Once the heater reaches 100c the attached Boiler will then start producing Steam
 
 The heater will produce Co2 which will need to be handled wither by venting through a chimney or turned into Carbon Dust, if the Co2 is not resolved and fills the heater, it will stop producing heat and slowly cool.
 
+### Building Usage Rates:
+| Building Name | Item Tested | Consumption | Production |
+| ------------- |-------------| -----|
+| Biomass Heater | Soild Biofuel | ~36/Min | ~48/Min |
+| Coal Heater	Coal | ~20/Min | ~75/Min |
+| Solution Heater | Fuel | ~14/Min | ~98/Min |
+| Nuclear Heater | Nuclear Fuel Rods | ~0.5/Min | ~10/Min |
 
+
+### Building Cost:
+TBD
+
+
+### Biomass Heater
+The biomass heater can produce 500c heat and can be fed with the following items:
+* Fabric
+* Leaves
+* Mycelia
+* Vines
+* Flower Petals
+* Wood
+* Biomass
+* Alien Organs
+* Alien Carapace
+* Solid Biofuel
+* Packaged Liquid Biofuel
+
+### Coal Heater
+The coal heater can produce 500c heat and can be fed with the following items:
+* Coal
+* Compacted Coal
+* Petrolium Coke
+
+### Solution Heater
+The Solution heater can produce 500c heat and can be fed with the following items:
+* Fuel
+* Liquid Biofuel
+* Turbo Fuel
+
+### Nuclear Heater
+The Nuclear heater can produce 1024c heat and can be fed with the following items:
+* Nuclear Fuel Rods
+* Advanced Reactor Cores

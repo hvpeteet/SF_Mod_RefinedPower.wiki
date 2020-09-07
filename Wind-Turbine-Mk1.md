@@ -1,4 +1,4 @@
-## Building Info
+## Building Information
 
 Can Generate power from 10MW-30MW depending on the height. If more than 1 turbine is in its range it will produce less. Maxes out at 4 turbines and generates no power at all.
 

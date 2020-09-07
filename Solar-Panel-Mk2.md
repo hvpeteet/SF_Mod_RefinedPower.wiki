@@ -1,4 +1,4 @@
-## Building Info
+## Building Information
 
 Generates 90MW during the day and some at night! Has a slider to set how much power you want to be maintained as an output! Has a higher efficiency due to its sun-tracking solar panel, which brings efficiency up to 69%!
 

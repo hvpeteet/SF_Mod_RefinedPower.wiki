@@ -1,4 +1,4 @@
-### Building Info
+### Building Information
 
 Can Generate 300MW. If more than 1 turbine is in its range it will produce less. Maxes out at 4 turbines and generates no power at all. Can be daisy-chained up to 2 power lines.
 

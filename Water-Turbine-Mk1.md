@@ -1,4 +1,4 @@
-## Building Info
+## Building Information
 
 Mk.1 water turbines can only be placed on dedicated nodes placed all around the world that can be found by the scanner! There are in total 413 Water turbine nodes all around the world. Water turbines Generate 8, 20, 50MW depending on the node it is placed on based on water speed
 

@@ -1,4 +1,4 @@
-## Building Info
+## Building Information
 
  Generates 20MW during the day! Has a slider to set how much power you want to be maintained as an output!
 

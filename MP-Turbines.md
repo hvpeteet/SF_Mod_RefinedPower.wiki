@@ -1,0 +1,13 @@
+### Building Information:
+Modular Power Turbines convert High Pressure Steam to produce RPM and Low Pressure Steam.
+
+RPM is used with the attached Generators you can lower or raise the RPM by discarding any steam and sending it directly out the output connection.
+
+The Low Pressure Steam must be piped out the turbines into a Steam cooling tower or used to create water. If the low pressure steam is not removed from the turbine the RPM will slowly decrease and eventually stop.
+
+### Building Usage Rates:
+
+
+### Building Cost:
+
+### Building Tier:
