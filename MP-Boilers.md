@@ -11,4 +11,4 @@ The Mk2 will consume approx 77m3/min water and produce approx 123m3/min High Pre
 | Building Name  | Item Tested | Consumption | Production  |
 | -------------- | ----------- | ----------- | ----------- |
 | Boiler Mk1     | Water       | ~44/Min     | ~72/Min     |
-| Boiler Mk2     | Water       | ~77/Min     | ~132/Min    |
+| Boiler Mk2     | Water       | ~77/Min     | ~123/Min    |
