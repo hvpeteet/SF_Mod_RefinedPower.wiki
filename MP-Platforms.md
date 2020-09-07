@@ -7,5 +7,5 @@ These platforms are used with the Modular Power Heaters on the bottom and Boiler
 ### Converter Platform:
 These platforms are used for the Modular Power Turbines & Generators.
 
-### Cooler Pltaform:
+### Cooler Platform:
 These platforms are used for the Co2 Chimney or Steam Chimney.
