@@ -4,6 +4,8 @@
     * [Wind Turbines](WindTurbines)
     * [Water Turbines](WaterTurbines)
     * [Solar Panels](SolarPanels)
+        * [Mk1](Solar-Panel-Mk1)
+        * [Mk2](Solar-Panel-Mk2)
     * [Reactors](Reactors)
     * [Dyson Sphere](DysonSphere)
 * Modular Power
