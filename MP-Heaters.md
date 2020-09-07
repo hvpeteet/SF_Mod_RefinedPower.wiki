@@ -9,7 +9,7 @@ The heater will produce Co2 which will need to be handled wither by venting thro
 | Building Name | Item Tested | Consumption | Production |
 | ------------- |-------------| -----|
 | Biomass Heater | Soild Biofuel | ~36/Min | ~48/Min |
-| Coal Heater	Coal | ~20/Min | ~75/Min |
+| Coal Heater | Coal | ~20/Min | ~75/Min |
 | Solution Heater | Fuel | ~14/Min | ~98/Min |
 | Nuclear Heater | Nuclear Fuel Rods | ~0.5/Min | ~10/Min |
 
