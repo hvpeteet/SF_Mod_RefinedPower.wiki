@@ -2,6 +2,9 @@
 * [Schematics](Schematics)
 * All Buildings
     * [Wind Turbines](WindTurbines)
+        * [Mk1](Wind-Turbine-Mk1)
+        * [Mk2](Wind-Turbine-Mk2)
+        * [Mk3](Wind-Turbine-Mk3)
     * [Water Turbines](WaterTurbines)
     * [Solar Panels](SolarPanels)
         * [Mk1](Solar-Panel-Mk1)
